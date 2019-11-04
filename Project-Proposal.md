@@ -47,7 +47,7 @@ _Figure 2._ This graphic shows a histogram of the U.S gun deaths by year from 20
 
 ##### (b) Individual goal(s) & role(s):
 - April Lee : Introduction, Research question, Team coordination
- + Goal :  I know how to identify problems and analyze the situation based on the datasets, and predict potential problems with possible solutions. I will further
+ + Goal :  I know how to identify problems and analyze the situation based on the datasets, and predict potential problems with possible solutions. I will further learn more about the gun violences in U.S. especially related to mass shootings.
 - Charlie Francesconi : Topic, Introduction, Markdown document creator, Team leader, and primary english speaker.
  + Goal : Put together an analysis of gun violence data that will provide some insight into gun violence by state. I also want to learn more about the issues we are examining in the data.
 - Alan Zheng : Possible data sets, Information visualization, Team +      coordination
