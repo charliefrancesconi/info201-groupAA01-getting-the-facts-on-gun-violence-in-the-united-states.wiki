@@ -32,10 +32,13 @@ Autumn 2019
 
 ## 4.0 Info visualizations
 Info visualizations are essential to analyze huge amounts of data by enabling us to easily identify key data trends. Thus, it will reveal patterns, conditions, and correlations for different aspects of the data. The two figures below (Figure 1. & Figure 2.), visualizes the shooting occurrences in a map. Both aforementioned figures help us understand where shootings occurred and measure how deadly the shootings were.
+
 ![information-visualization-1](/images/information-visualization-1.png)
+
 _Figure 1._ This graphic shows the locations of mass shooting incidents and their quick info. In our project, we propose to create a similar information visualization and allow users to explore the density and detail of gun violence incidents. (Source: Mother Jones) [3]
 
 ![information-visualization-2](/images/information-visualization-2.png)
+
 _Figure 2._ This graphic shows a histogram of the U.S gun deaths by year from 2012 to 2016. In our project, we decided to use such visualizations to more accurately present our data details. (Source: Daniel Nass) [4]
 
 ## 5.0 Team Coordination
