@@ -8,7 +8,7 @@ Autumn 2019
 
 #### 1.1 Problem Situation
 - **Stakeholders:** United States citizens all have a stake in the gun control debate and demand the truth behind gun violence. Gun lobbyists and activist groups like the National Rifle Association use money and political power to influence how gun violence is perceived.
-- **Problem Setting:** The Current United States of America and its sates each represent a variation of the problem.
+- **Problem Setting:** The Current United States of America and its states each represent a variation of the problem.
 - **Values and Tensions:** The United States Constitution guarantees the right to bear arms yet many are questioning if high gun violence is worth that freedom.
 - **Policy and ethic elements:** Each state in the US has its own variation of gun ownership laws and policies. Changes from state to state may effect gun violence.
 
