@@ -37,7 +37,7 @@ Info visualizations are essential to analyze huge amounts of data by enabling us
 
 _Figure 1._ This graphic shows the locations of mass shooting incidents and their quick info. In our project, we propose to create a similar information visualization and allow users to explore the density and detail of gun violence incidents. (Source: Mother Jones) [3]
 
-![information-visualization-2](/images/information-visualization-2.png)
+![information-visualization-2](https://www.thetrace.org/wp-content/uploads/2018/01/cdc-deaths-v3-1280x0-c-default.png)
 
 _Figure 2._ This graphic shows a histogram of the U.S gun deaths by year from 2012 to 2016. In our project, we decided to use such visualizations to more accurately present our data details. (Source: Daniel Nass) [4]
 
