@@ -33,7 +33,7 @@ Autumn 2019
 ## 4.0 Info visualizations
 Info visualizations are essential to analyze huge amounts of data by enabling us to easily identify key data trends. Thus, it will reveal patterns, conditions, and correlations for different aspects of the data. The two figures below (Figure 1. & Figure 2.), visualizes the shooting occurrences in a map. Both aforementioned figures help us understand where shootings occurred and measure how deadly the shootings were.
 
-![information-visualization-1](https://assets.motherjones.com/interactives/projects/2018/mojo_mass_shootings_4/index.html)
+![information-visualization-1](https://www.motherjones.com/wp-content/uploads/2012/07/new-f-w-mass-shootings-map.png?w=1200&h=630&crop=1)
 
 _Figure 1._ This graphic shows the locations of mass shooting incidents and their quick info. In our project, we propose to create a similar information visualization and allow users to explore the density and detail of gun violence incidents. (Source: Mother Jones) [3]
 
